@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { TickerTape } from "@/components/tradingview/ticker-tape";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -54,6 +55,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <SiteHeader />
+        <TickerTape />
         <main className="flex-1">{children}</main>
         <SiteFooter />
       </body>
